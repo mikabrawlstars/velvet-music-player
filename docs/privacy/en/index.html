@@ -15,12 +15,12 @@
 <a class="skip" href="#content">Skip to content</a>
 <header class="site-header"><div class="wrap"><a class="brand" href="../../" aria-label="Velvet home">velvet<span>·</span></a><a class="header-link" href="https://github.com/mikabrawlstars/velvet-music-player">Public project</a></div></header>
 <main class="wrap" id="content">
-<div class="hero"><div class="eyebrow">Velvet: Music Player</div><h1>Privacy Policy</h1><p class="lead">What data Velvet processes, what stays on your device, what is synced with your Velvet account and when external services are involved.</p><p class="meta">Last updated: <time datetime="2026-11-06">6 November 2026</time> · applies to Velvet 2.14 and later · Language: English · <a href="../" hreflang="de" lang="de">Deutsche Fassung</a></p></div>
+<div class="hero"><div class="eyebrow">Velvet: Music Player</div><h1>Privacy Policy</h1><p class="lead">What data Velvet processes, what stays on your device, what is synced with your Velvet account and when external services are involved.</p><p class="meta">Last updated: <time datetime="2026-11-25">25 November 2026</time> · applies to Velvet 2.14 and later · Language: English · <a href="../" hreflang="de" lang="de">Deutsche Fassung</a></p></div>
 <div class="notice"><strong>At a glance</strong>
 <table class="overview" aria-label="Overview: where which data is processed">
 <tr><th scope="row">Only on your device</th><td>Music files, cover files, file paths and your own TTML lyrics – always. Without an account, also your library, listening history and settings.</td></tr>
 <tr><th scope="row">Velvet server in Frankfurt<br><span class="fine">only with a Velvet account</span></th><td>Account and profile, library, settings, listening history and statistics, search history and Continuity. With Google sign-in, additionally your Google ID and email address.</td></tr>
-<tr><th scope="row">Third parties<br><span class="fine">only when you use the feature</span></th><td>Google (sign-in, music videos), Spotify, TIDAL, Spicy Lyrics and the Microsoft Store – each receiving only the data needed for the request.</td></tr>
+<tr><th scope="row">Third parties<br><span class="fine">only when you use the feature</span></th><td>Google (sign-in, music videos), Spotify, TIDAL, Spicy Lyrics, LRCLIB and the Microsoft Store – each receiving only the data needed for the request.</td></tr>
 <tr><th scope="row">Never</th><td>Advertising, tracking, external product analytics or selling of data.</td></tr>
 </table>
 <p class="fine">This is an English translation of the German privacy policy. If the two versions differ, the <a href="../" hreflang="de" lang="de">German version</a> prevails. Details follow in the sections below.</p></div>
@@ -117,6 +117,9 @@
 <h3>Spicy Lyrics</h3>
 <p>Spicy Lyrics is used only by the local background service on your device, and only if it is set up for it. If no preferred TTML of your own exists, it calls the official Spicy Lyrics Developer API. The Spotify track ID assigned to the song is transmitted; if needed, catalogue metadata is queried first to identify the song. Spicy receives no Velvet credentials, no Velvet account ID and no personal library.</p>
 <p>The response may contain synced or static lyrics and details of the source, uploader and maker. Velvet shows these details and any profile links supplied for attribution; clicking a credit link opens the respective external website. The lyrics are stored only temporarily for display. More information: <a href="https://developers.spicylyrics.org/privacy">Spicy Lyrics Developer API privacy</a>.</p>
+<h3>LRCLIB</h3>
+<p>If Velvet finds neither your own lyrics nor lyrics from Spicy, it searches the free community database <a href="https://lrclib.net">LRCLIB</a>. Only the song title, artist, album where available and the song length are sent. If you are signed in, the Velvet server makes the request, so LRCLIB sees the server's address instead of yours. In guest mode the local background service on your device asks directly. LRCLIB receives no Velvet sign-in data, no account ID and no library. LRCLIB's website is delivered through Cloudflare, which also processes connection data in the process.</p>
+<p>Velvet shows lyrics found there with the note "Lyrics from LRCLIB". Under Lyrics in the settings you can switch off "Find lyrics on LRCLIB" for each device.</p>
 
 <h3>Microsoft Store</h3>
 <p>If you install Velvet from the Microsoft Store, Microsoft processes data on purchase, download, installation and updates under its own responsibility, according to the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>. The developer receives no payment data through this. The developer may receive aggregated statistics from Microsoft (such as download numbers) and, depending on your Windows diagnostic settings, crash reports.</p>
@@ -138,8 +141,9 @@
 <dt>Spotify tokens</dt><dd>Access tokens are valid for the period set by the provider. A refresh token allows renewal until the connection is removed or the permission revoked. When you disconnect Spotify in Velvet, the local token storage is removed.</dd>
 <dt>Spicy Lyrics cache</dt><dd>Lyrics and related details stay only in the memory of the local background service, for at most seven days, shorter if evicted or on restart. This is below the maximum of 30 days permitted by Spicy.</dd>
 <dt>YouTube search results</dt><dd>A found video is cached for up to seven days, a result without a match for up to one day, without any link to an account. Expired entries are removed at start-up and hourly afterwards.</dd>
+<dt>LRCLIB search results</dt><dd>Found lyrics are cached for up to seven days, a result without a match for up to one day, without any link to an account – on the Velvet server when signed in, on your device in guest mode. Expired entries are removed at start-up and hourly afterwards.</dd>
 <dt>Logs</dt><dd>The count of sign-in attempts per IP address and username exists only in memory and is discarded after about 15 minutes (about one minute for Google sign-in). The internal error overview holds at most 300 entries in memory and is lost on restart. Start-up and error messages of the service contain no personal request contents. Change logs of developer accounts remain as long as the edited data exists.</dd>
-<dt>Contact and external services</dt><dd>Contact requests are kept as long as they are needed for handling and necessary traceability. They are then deleted unless a statutory retention obligation or a specific legal defence prevents this. For data held by Google, Spotify, TIDAL, Spicy, Microsoft, Oracle and GitHub, their own retention rules also apply.</dd>
+<dt>Contact and external services</dt><dd>Contact requests are kept as long as they are needed for handling and necessary traceability. They are then deleted unless a statutory retention obligation or a specific legal defence prevents this. For data held by Google, Spotify, TIDAL, Spicy, LRCLIB, Microsoft, Oracle and GitHub, their own retention rules also apply.</dd>
 </dl>
 </section>
 
@@ -192,5 +196,5 @@
 <p>This version replaces the version of 25 September 2026, which described a development state without the Velvet server. The English translation was first published on 6 November 2026.</p>
 </section>
 </article></div></main>
-<footer class="site-footer"><div class="wrap"><span>Velvet: Music Player · Last updated 6 November 2026</span><a href="#content">Back to top</a></div></footer>
+<footer class="site-footer"><div class="wrap"><span>Velvet: Music Player · Last updated 25 November 2026</span><a href="#content">Back to top</a></div></footer>
 </body></html>

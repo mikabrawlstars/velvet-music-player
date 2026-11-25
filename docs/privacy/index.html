@@ -15,12 +15,12 @@
 <a class="skip" href="#inhalt">Zum Inhalt</a>
 <header class="site-header"><div class="wrap"><a class="brand" href="../" aria-label="Velvet Startseite">velvet<span>·</span></a><a class="header-link" href="https://github.com/mikabrawlstars/velvet-music-player">Öffentliches Projekt</a></div></header>
 <main class="wrap" id="inhalt">
-<div class="hero"><div class="eyebrow">Velvet: Music Player</div><h1>Datenschutz&shy;erklärung</h1><p class="lead">Welche Daten Velvet verarbeitet, was auf deinem Gerät bleibt, was mit deinem Velvet-Account synchronisiert wird und wann externe Dienste beteiligt sind.</p><p class="meta">Stand: <time datetime="2026-11-06">6. November 2026</time> · gilt für Velvet ab Version 2.14 · Sprache: Deutsch · <a href="en/" hreflang="en" lang="en">English version</a></p></div>
+<div class="hero"><div class="eyebrow">Velvet: Music Player</div><h1>Datenschutz&shy;erklärung</h1><p class="lead">Welche Daten Velvet verarbeitet, was auf deinem Gerät bleibt, was mit deinem Velvet-Account synchronisiert wird und wann externe Dienste beteiligt sind.</p><p class="meta">Stand: <time datetime="2026-11-25">25. November 2026</time> · gilt für Velvet ab Version 2.14 · Sprache: Deutsch · <a href="en/" hreflang="en" lang="en">English version</a></p></div>
 <div class="notice"><strong>Auf einen Blick</strong>
 <table class="overview" aria-label="Übersicht: wo welche Daten verarbeitet werden">
 <tr><th scope="row">Nur auf deinem Gerät</th><td>Musikdateien, Cover-Dateien, Dateipfade und eigene TTML-Lyrics – immer. Ohne Account auch Bibliothek, Hörverlauf und Einstellungen.</td></tr>
 <tr><th scope="row">Velvet-Server in Frankfurt<br><span class="fine">nur mit Velvet-Account</span></th><td>Account und Profil, Bibliothek, Einstellungen, Hörverlauf und Statistiken, Suchverlauf und Continuity. Bei Google-Anmeldung zusätzlich Google-Kennung und E-Mail-Adresse.</td></tr>
-<tr><th scope="row">Drittanbieter<br><span class="fine">nur wenn du die Funktion nutzt</span></th><td>Google (Anmeldung, Musikvideos), Spotify, TIDAL, Spicy Lyrics und Microsoft Store – jeweils nur die für die Anfrage nötigen Daten.</td></tr>
+<tr><th scope="row">Drittanbieter<br><span class="fine">nur wenn du die Funktion nutzt</span></th><td>Google (Anmeldung, Musikvideos), Spotify, TIDAL, Spicy Lyrics, LRCLIB und Microsoft Store – jeweils nur die für die Anfrage nötigen Daten.</td></tr>
 <tr><th scope="row">Gibt es nicht</th><td>Werbung, Tracking, externe Produktanalyse und Verkauf von Daten.</td></tr>
 </table>
 <p class="fine">Einzelheiten stehen in den Abschnitten unten.</p></div>
@@ -117,6 +117,9 @@
 <h3>Spicy Lyrics</h3>
 <p>Spicy Lyrics wird nur vom lokalen Hintergrunddienst auf deinem Gerät verwendet, und nur wenn er dafür eingerichtet ist. Liegt keine vorrangige eigene TTML vor, ruft er die offizielle Spicy Lyrics Developer API auf. Übermittelt wird die dem Song zugeordnete Spotify-Track-ID; bei Bedarf werden vorher Katalog-Metadaten zum Zuordnen des Songs abgefragt. Spicy erhält keine Velvet-Anmeldedaten, keine Velvet-Account-ID und keine persönliche Bibliothek.</p>
 <p>Die Antwort kann synchronisierte oder statische Lyrics sowie Angaben zur Quelle und zu Uploader und Maker enthalten. Velvet zeigt diese Angaben und gegebenenfalls mitgelieferte Profilverknüpfungen zur Attribution an; ein Klick auf einen Credit-Link öffnet die betreffende externe Website. Die Lyrics werden nur vorübergehend für die Anzeige gespeichert. Weitere Informationen: <a href="https://developers.spicylyrics.org/privacy">Datenschutz der Spicy Lyrics Developer API</a>.</p>
+<h3>LRCLIB</h3>
+<p>Findet Velvet weder eigene Lyrics noch Lyrics bei Spicy, sucht es in der freien Community-Datenbank <a href="https://lrclib.net">LRCLIB</a>. Übermittelt werden nur Songtitel, Artist, gegebenenfalls Album und die Länge des Songs. Bist du angemeldet, stellt der Velvet-Server die Anfrage; LRCLIB sieht dann die Adresse des Servers statt deiner eigenen. Im Gastmodus fragt der lokale Hintergrunddienst auf deinem Gerät direkt an. LRCLIB erhält keine Velvet-Anmeldedaten, keine Account-ID und keine Bibliothek. Die Website von LRCLIB wird über Cloudflare ausgeliefert, das dabei ebenfalls Verbindungsdaten verarbeitet.</p>
+<p>Gefundene Lyrics zeigt Velvet mit dem Hinweis „Lyrics von LRCLIB“ an. In den Einstellungen unter Lyrics kannst du „Lyrics bei LRCLIB suchen“ für das jeweilige Gerät ausschalten.</p>
 
 <h3>Microsoft Store</h3>
 <p>Wenn du Velvet über den Microsoft Store installierst, verarbeitet Microsoft Daten zu Erwerb, Download, Installation und Updates in eigener Verantwortung, nach der <a href="https://privacy.microsoft.com/de-de/privacystatement">Microsoft-Datenschutzerklärung</a>. Der Entwickler erhält darüber keine Zahlungsdaten. Er kann von Microsoft zusammengefasste Statistiken (etwa Downloadzahlen) erhalten, abhängig von deinen Windows-Diagnoseeinstellungen auch Absturzberichte.</p>
@@ -138,8 +141,9 @@
 <dt>Spotify-Tokens</dt><dd>Zugriffstokens gelten für die vom Provider festgelegte Laufzeit. Ein Refresh-Token ermöglicht die Erneuerung, bis die Verbindung getrennt oder die Berechtigung widerrufen wird. Wenn du Spotify in Velvet trennst, wird die lokale Token-Speicherung entfernt.</dd>
 <dt>Spicy-Lyrics-Cache</dt><dd>Lyrics und zugehörige Angaben bleiben nur im Arbeitsspeicher des lokalen Hintergrunddienstes, höchstens sieben Tage, bei Verdrängung oder Neustart auch kürzer. Damit liegt die Speicherung unter der von Spicy erlaubten Höchstgrenze von 30 Tagen.</dd>
 <dt>YouTube-Suchergebnisse</dt><dd>Ein gefundenes Video wird bis zu sieben Tage, ein Ergebnis ohne Treffer bis zu einen Tag zwischengespeichert, ohne Bezug zu einem Account. Abgelaufene Einträge werden beim Start und danach stündlich entfernt.</dd>
+<dt>LRCLIB-Suchergebnisse</dt><dd>Gefundene Lyrics werden bis zu sieben Tage, ein Ergebnis ohne Treffer bis zu einen Tag zwischengespeichert, ohne Bezug zu einem Account – angemeldet auf dem Velvet-Server, im Gastmodus auf deinem Gerät. Abgelaufene Einträge werden beim Start und danach stündlich entfernt.</dd>
 <dt>Protokolle</dt><dd>Die Zählung von Anmeldeversuchen je IP-Adresse und Username besteht nur im Arbeitsspeicher und wird nach etwa 15 Minuten verworfen (bei der Google-Anmeldung nach etwa einer Minute). Die interne Fehlerübersicht umfasst höchstens 300 Einträge im Arbeitsspeicher und geht bei einem Neustart verloren. Start- und Fehlermeldungen des Dienstes enthalten keine personenbezogenen Anfrageinhalte. Änderungsprotokolle von Developer-Accounts bleiben bestehen, solange die bearbeiteten Daten bestehen.</dd>
-<dt>Kontakt und externe Dienste</dt><dd>Kontaktanfragen werden aufbewahrt, solange sie für die Bearbeitung und eine erforderliche Nachvollziehbarkeit benötigt werden. Danach werden sie gelöscht, sofern keine gesetzliche Aufbewahrungspflicht oder konkrete Rechtsverteidigung entgegensteht. Für Daten bei Google, Spotify, TIDAL, Spicy, Microsoft, Oracle und GitHub gelten außerdem deren eigene Speicherregeln.</dd>
+<dt>Kontakt und externe Dienste</dt><dd>Kontaktanfragen werden aufbewahrt, solange sie für die Bearbeitung und eine erforderliche Nachvollziehbarkeit benötigt werden. Danach werden sie gelöscht, sofern keine gesetzliche Aufbewahrungspflicht oder konkrete Rechtsverteidigung entgegensteht. Für Daten bei Google, Spotify, TIDAL, Spicy, LRCLIB, Microsoft, Oracle und GitHub gelten außerdem deren eigene Speicherregeln.</dd>
 </dl>
 </section>
 
@@ -192,5 +196,5 @@
 <p>Diese Fassung ersetzt die Fassung vom 25. September 2026. Diese beschrieb einen Entwicklungsstand ohne Velvet-Server.</p>
 </section>
 </article></div></main>
-<footer class="site-footer"><div class="wrap"><span>Velvet: Music Player · Stand 6. November 2026</span><a href="#inhalt">Zurück nach oben</a></div></footer>
+<footer class="site-footer"><div class="wrap"><span>Velvet: Music Player · Stand 25. November 2026</span><a href="#inhalt">Zurück nach oben</a></div></footer>
 </body></html>
